@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+
+# 播放内核（不提交，原因见 README）
+libmpv-2.dll
+
+# 便携包
+MinPlay-portable.zip
+python/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
